@@ -1,0 +1,25 @@
+{
+  "name": "shopify-catalog-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo project: supplier feed to Shopify catalog sync (Admin GraphQL, dry run, bulk mode, run history)",
+  "license": "MIT",
+  "author": "Hoang Buu",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "fixtures": "node scripts/gen-fixtures.ts",
+    "sync": "node src/cli.ts",
+    "serve": "node src/web/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

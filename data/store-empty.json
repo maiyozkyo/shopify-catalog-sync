@@ -1,0 +1,24 @@
+{
+ "products": [],
+ "locations": [
+  {
+   "id": "gid://shopify/Location/1",
+   "name": "Main Warehouse"
+  },
+  {
+   "id": "gid://shopify/Location/2",
+   "name": "Retail Store"
+  }
+ ],
+ "nextId": 5000,
+ "writes": 0,
+ "idempotency": {},
+ "faults": [
+  {
+   "op": "productSet",
+   "match": "sable-pullover-hoodie",
+   "message": "Image could not be downloaded: https://images.example.com/alder-finch/sable-pullover-hoodie-black.jpg returned 404",
+   "remaining": 1
+  }
+ ]
+}

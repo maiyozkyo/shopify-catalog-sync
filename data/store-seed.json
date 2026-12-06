@@ -1,0 +1,5567 @@
+{
+ "products": [
+  {
+   "id": "gid://shopify/Product/1000",
+   "handle": "linden-crew-t-shirt",
+   "title": "Linden Crew T-Shirt",
+   "vendor": "Alder & Finch",
+   "productType": "T-Shirt",
+   "tags": [
+    "t-shirt",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Linden Crew T-Shirt from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1001",
+     "sku": "AF-TEE-01-BLA-S",
+     "price": "26.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1002",
+     "stock": {
+      "main_warehouse": 16,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1003",
+     "sku": "AF-TEE-01-BLA-M",
+     "price": "26.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1004",
+     "stock": {
+      "main_warehouse": 2,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1005",
+     "sku": "AF-TEE-01-BLA-L",
+     "price": "26.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1006",
+     "stock": {
+      "main_warehouse": 25,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1007",
+     "sku": "AF-TEE-01-SLA-S",
+     "price": "26.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1008",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1009",
+     "sku": "AF-TEE-01-SLA-M",
+     "price": "26.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1010",
+     "stock": {
+      "main_warehouse": 33,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1011",
+     "sku": "AF-TEE-01-SLA-L",
+     "price": "26.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1012",
+     "stock": {
+      "main_warehouse": 15,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1013",
+     "sku": "AF-TEE-01-WHI-S",
+     "price": "26.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1014",
+     "stock": {
+      "main_warehouse": 45,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1015",
+     "sku": "AF-TEE-01-WHI-M",
+     "price": "26.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1016",
+     "stock": {
+      "main_warehouse": 2,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1017",
+     "sku": "AF-TEE-01-WHI-L",
+     "price": "26.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1018",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-crew-t-shirt-white.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1019",
+   "handle": "linden-pullover-hoodie",
+   "title": "Linden Pullover Hoodie",
+   "vendor": "Alder & Finch",
+   "productType": "Hoodie",
+   "tags": [
+    "hoodie",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Linden Pullover Hoodie from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1020",
+     "sku": "AF-HDY-02-NAV-XS",
+     "price": "66.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1021",
+     "stock": {
+      "main_warehouse": 60,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1022",
+     "sku": "AF-HDY-02-NAV-S",
+     "price": "66.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1023",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1024",
+     "sku": "AF-HDY-02-NAV-M",
+     "price": "66.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1025",
+     "stock": {
+      "main_warehouse": 47,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1026",
+     "sku": "AF-HDY-02-NAV-L",
+     "price": "66.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1027",
+     "stock": {
+      "main_warehouse": 29,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1028",
+     "sku": "AF-HDY-02-NAV-XL",
+     "price": "66.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1029",
+     "stock": {
+      "main_warehouse": 19,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1030",
+     "sku": "AF-HDY-02-SLA-XS",
+     "price": "66.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1031",
+     "stock": {
+      "main_warehouse": 17,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1032",
+     "sku": "AF-HDY-02-SLA-S",
+     "price": "66.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1033",
+     "stock": {
+      "main_warehouse": 37,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1034",
+     "sku": "AF-HDY-02-SLA-M",
+     "price": "66.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1035",
+     "stock": {
+      "main_warehouse": 61,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1036",
+     "sku": "AF-HDY-02-SLA-L",
+     "price": "66.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1037",
+     "stock": {
+      "main_warehouse": 56,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1038",
+     "sku": "AF-HDY-02-SLA-XL",
+     "price": "66.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1039",
+     "stock": {
+      "main_warehouse": 39,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1040",
+     "sku": "AF-HDY-02-FOR-XS",
+     "price": "66.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1041",
+     "stock": {
+      "main_warehouse": 31,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1042",
+     "sku": "AF-HDY-02-FOR-S",
+     "price": "66.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1043",
+     "stock": {
+      "main_warehouse": 15,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1044",
+     "sku": "AF-HDY-02-FOR-M",
+     "price": "66.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1045",
+     "stock": {
+      "main_warehouse": 42,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1046",
+     "sku": "AF-HDY-02-FOR-L",
+     "price": "66.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1047",
+     "stock": {
+      "main_warehouse": 64,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1048",
+     "sku": "AF-HDY-02-FOR-XL",
+     "price": "66.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1049",
+     "stock": {
+      "main_warehouse": 51,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-pullover-hoodie-forest.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1050",
+   "handle": "harbor-denim-jeans",
+   "title": "Harbor Denim Jeans",
+   "vendor": "Alder & Finch",
+   "productType": "Jeans",
+   "tags": [
+    "jeans",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Harbor Denim Jeans from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1051",
+     "sku": "AF-JNS-03-FOR-XS",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1052",
+     "stock": {
+      "main_warehouse": 42,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1053",
+     "sku": "AF-JNS-03-FOR-S",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1054",
+     "stock": {
+      "main_warehouse": 13,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1055",
+     "sku": "AF-JNS-03-FOR-M",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1056",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1057",
+     "sku": "AF-JNS-03-FOR-L",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1058",
+     "stock": {
+      "main_warehouse": 39,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1059",
+     "sku": "AF-JNS-03-FOR-XL",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1060",
+     "stock": {
+      "main_warehouse": 18,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1061",
+     "sku": "AF-JNS-03-SAN-XS",
+     "price": "61.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1062",
+     "stock": {
+      "main_warehouse": 8,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1063",
+     "sku": "AF-JNS-03-SAN-S",
+     "price": "61.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1064",
+     "stock": {
+      "main_warehouse": 56,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1065",
+     "sku": "AF-JNS-03-SAN-M",
+     "price": "61.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1066",
+     "stock": {
+      "main_warehouse": 57,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1067",
+     "sku": "AF-JNS-03-SAN-L",
+     "price": "61.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1068",
+     "stock": {
+      "main_warehouse": 1,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1069",
+     "sku": "AF-JNS-03-SAN-XL",
+     "price": "61.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1070",
+     "stock": {
+      "main_warehouse": 46,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1071",
+     "sku": "AF-JNS-03-OLI-XS",
+     "price": "61.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1072",
+     "stock": {
+      "main_warehouse": 20,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1073",
+     "sku": "AF-JNS-03-OLI-S",
+     "price": "61.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1074",
+     "stock": {
+      "main_warehouse": 32,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1075",
+     "sku": "AF-JNS-03-OLI-M",
+     "price": "61.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1076",
+     "stock": {
+      "main_warehouse": 59,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1077",
+     "sku": "AF-JNS-03-OLI-L",
+     "price": "61.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1078",
+     "stock": {
+      "main_warehouse": 5,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1079",
+     "sku": "AF-JNS-03-OLI-XL",
+     "price": "61.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1080",
+     "stock": {
+      "main_warehouse": 25,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-denim-jeans-olive.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1081",
+   "handle": "linden-field-jacket",
+   "title": "Linden Field - Jacket",
+   "vendor": "Alder & Finch",
+   "productType": "Jacket",
+   "tags": [
+    "jacket",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Linden Field Jacket from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1082",
+     "sku": "AF-JKT-04-SAN-S",
+     "price": "105.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1083",
+     "stock": {
+      "main_warehouse": 26,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1084",
+     "sku": "AF-JKT-04-SAN-M",
+     "price": "105.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1085",
+     "stock": {
+      "main_warehouse": 27,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1086",
+     "sku": "AF-JKT-04-SAN-L",
+     "price": "105.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1087",
+     "stock": {
+      "main_warehouse": 22,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1088",
+     "sku": "AF-JKT-04-FOR-S",
+     "price": "105.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1089",
+     "stock": {
+      "main_warehouse": 20,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1090",
+     "sku": "AF-JKT-04-FOR-M",
+     "price": "105.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1091",
+     "stock": {
+      "main_warehouse": 25,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1092",
+     "sku": "AF-JKT-04-FOR-L",
+     "price": "105.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1093",
+     "stock": {
+      "main_warehouse": 8,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1094",
+     "sku": "AF-JKT-04-OLI-S",
+     "price": "105.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1095",
+     "stock": {
+      "main_warehouse": 48,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1096",
+     "sku": "AF-JKT-04-OLI-M",
+     "price": "105.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1097",
+     "stock": {
+      "main_warehouse": 53,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1098",
+     "sku": "AF-JKT-04-OLI-L",
+     "price": "105.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1099",
+     "stock": {
+      "main_warehouse": 27,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-field-jacket-olive.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1100",
+   "handle": "harbor-summer-dress",
+   "title": "Harbor Summer Dress",
+   "vendor": "Alder & Finch",
+   "productType": "Dress",
+   "tags": [
+    "dress",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Harbor Summer Dress from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1101",
+     "sku": "AF-DRS-05-BLA-XS",
+     "price": "57.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1102",
+     "stock": {
+      "main_warehouse": 60,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1103",
+     "sku": "AF-DRS-05-BLA-S",
+     "price": "57.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1104",
+     "stock": {
+      "main_warehouse": 17,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1105",
+     "sku": "AF-DRS-05-BLA-M",
+     "price": "57.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1106",
+     "stock": {
+      "main_warehouse": 18,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1107",
+     "sku": "AF-DRS-05-BLA-L",
+     "price": "57.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1108",
+     "stock": {
+      "main_warehouse": 33,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1109",
+     "sku": "AF-DRS-05-BLA-XL",
+     "price": "57.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1110",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1111",
+     "sku": "AF-DRS-05-WHI-XS",
+     "price": "57.99",
+     "options": {
+      "Color": "White",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1112",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1113",
+     "sku": "AF-DRS-05-WHI-S",
+     "price": "57.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1114",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1115",
+     "sku": "AF-DRS-05-WHI-M",
+     "price": "57.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1116",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1117",
+     "sku": "AF-DRS-05-WHI-L",
+     "price": "57.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1118",
+     "stock": {
+      "main_warehouse": 34,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1119",
+     "sku": "AF-DRS-05-WHI-XL",
+     "price": "57.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1120",
+     "stock": {
+      "main_warehouse": 8,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1121",
+     "sku": "AF-DRS-05-FOR-XS",
+     "price": "57.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1122",
+     "stock": {
+      "main_warehouse": 65,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1123",
+     "sku": "AF-DRS-05-FOR-S",
+     "price": "57.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1124",
+     "stock": {
+      "main_warehouse": 52,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1125",
+     "sku": "AF-DRS-05-FOR-M",
+     "price": "57.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1126",
+     "stock": {
+      "main_warehouse": 8,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1127",
+     "sku": "AF-DRS-05-FOR-L",
+     "price": "57.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1128",
+     "stock": {
+      "main_warehouse": 63,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1129",
+     "sku": "AF-DRS-05-FOR-XL",
+     "price": "57.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1130",
+     "stock": {
+      "main_warehouse": 64,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-summer-dress-forest.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1131",
+   "handle": "willow-chino-shorts",
+   "title": "Willow Chino Shorts",
+   "vendor": "Alder & Finch",
+   "productType": "Shorts",
+   "tags": [
+    "shorts",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Willow Chino Shorts from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1132",
+     "sku": "AF-SHT-06-OLI-S",
+     "price": "33.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1133",
+     "stock": {
+      "main_warehouse": 31,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/willow-chino-shorts-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1134",
+     "sku": "AF-SHT-06-OLI-M",
+     "price": "33.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1135",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/willow-chino-shorts-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1136",
+     "sku": "AF-SHT-06-OLI-L",
+     "price": "33.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1137",
+     "stock": {
+      "main_warehouse": 19,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/willow-chino-shorts-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1138",
+     "sku": "AF-SHT-06-NAV-S",
+     "price": "33.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1139",
+     "stock": {
+      "main_warehouse": 45,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/willow-chino-shorts-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1140",
+     "sku": "AF-SHT-06-NAV-M",
+     "price": "33.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1141",
+     "stock": {
+      "main_warehouse": 11,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/willow-chino-shorts-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1142",
+     "sku": "AF-SHT-06-NAV-L",
+     "price": "33.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1143",
+     "stock": {
+      "main_warehouse": 14,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/willow-chino-shorts-navy.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1144",
+   "handle": "birch-twill-cap",
+   "title": "Birch Twill Cap",
+   "vendor": "Alder & Finch",
+   "productType": "Cap",
+   "tags": [
+    "cap",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Birch Twill Cap from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1145",
+     "sku": "AF-CAP-07-BLA-ONESIZE",
+     "price": "18.99",
+     "options": {
+      "Color": "Black",
+      "Size": "One Size"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1146",
+     "stock": {
+      "main_warehouse": 38,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-twill-cap-black.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1147",
+   "handle": "sable-merino-knit",
+   "title": "Sable Merino Knit",
+   "vendor": "Alder & Finch",
+   "productType": "Knit",
+   "tags": [
+    "knit",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Sable Merino Knit from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1148",
+     "sku": "AF-KNT-08-WHI-S",
+     "price": "85.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1149",
+     "stock": {
+      "main_warehouse": 33,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1150",
+     "sku": "AF-KNT-08-WHI-M",
+     "price": "85.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1151",
+     "stock": {
+      "main_warehouse": 2,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1152",
+     "sku": "AF-KNT-08-WHI-L",
+     "price": "85.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1153",
+     "stock": {
+      "main_warehouse": 59,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1154",
+     "sku": "AF-KNT-08-WHI-XL",
+     "price": "85.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1155",
+     "stock": {
+      "main_warehouse": 55,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1156",
+     "sku": "AF-KNT-08-OLI-S",
+     "price": "85.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1157",
+     "stock": {
+      "main_warehouse": 47,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1158",
+     "sku": "AF-KNT-08-OLI-M",
+     "price": "85.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1159",
+     "stock": {
+      "main_warehouse": 29,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1160",
+     "sku": "AF-KNT-08-OLI-L",
+     "price": "85.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1161",
+     "stock": {
+      "main_warehouse": 5,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1162",
+     "sku": "AF-KNT-08-OLI-XL",
+     "price": "85.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1163",
+     "stock": {
+      "main_warehouse": 11,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1164",
+     "sku": "AF-KNT-08-RUS-S",
+     "price": "85.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1165",
+     "stock": {
+      "main_warehouse": 5,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1166",
+     "sku": "AF-KNT-08-RUS-M",
+     "price": "85.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1167",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1168",
+     "sku": "AF-KNT-08-RUS-L",
+     "price": "85.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1169",
+     "stock": {
+      "main_warehouse": 55,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1170",
+     "sku": "AF-KNT-08-RUS-XL",
+     "price": "85.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1171",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/sable-merino-knit-rust.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1172",
+   "handle": "juniper-crew-t-shirt",
+   "title": "Juniper Crew T-Shirt",
+   "vendor": "Alder & Finch",
+   "productType": "T-Shirt",
+   "tags": [
+    "t-shirt",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Juniper Crew T-Shirt from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1173",
+     "sku": "AF-TEE-09-WHI-XS",
+     "price": "25.99",
+     "options": {
+      "Color": "White",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1174",
+     "stock": {
+      "main_warehouse": 21,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1175",
+     "sku": "AF-TEE-09-WHI-S",
+     "price": "25.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1176",
+     "stock": {
+      "main_warehouse": 46,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1177",
+     "sku": "AF-TEE-09-WHI-M",
+     "price": "25.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1178",
+     "stock": {
+      "main_warehouse": 22,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1179",
+     "sku": "AF-TEE-09-WHI-L",
+     "price": "25.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1180",
+     "stock": {
+      "main_warehouse": 42,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1181",
+     "sku": "AF-TEE-09-WHI-XL",
+     "price": "25.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1182",
+     "stock": {
+      "main_warehouse": 8,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1183",
+     "sku": "AF-TEE-09-NAV-XS",
+     "price": "25.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1184",
+     "stock": {
+      "main_warehouse": 22,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1185",
+     "sku": "AF-TEE-09-NAV-S",
+     "price": "25.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1186",
+     "stock": {
+      "main_warehouse": 22,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1187",
+     "sku": "AF-TEE-09-NAV-M",
+     "price": "25.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1188",
+     "stock": {
+      "main_warehouse": 31,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1189",
+     "sku": "AF-TEE-09-NAV-L",
+     "price": "25.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1190",
+     "stock": {
+      "main_warehouse": 59,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1191",
+     "sku": "AF-TEE-09-NAV-XL",
+     "price": "25.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1192",
+     "stock": {
+      "main_warehouse": 47,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-crew-t-shirt-navy.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1193",
+   "handle": "cedar-pullover-hoodie",
+   "title": "Cedar Pullover Hoodie",
+   "vendor": "Alder & Finch",
+   "productType": "Hoodie",
+   "tags": [
+    "hoodie",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Cedar Pullover Hoodie from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1194",
+     "sku": "AF-HDY-10-SAN-S",
+     "price": "52.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1195",
+     "stock": {
+      "main_warehouse": 50,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1196",
+     "sku": "AF-HDY-10-SAN-M",
+     "price": "52.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1197",
+     "stock": {
+      "main_warehouse": 39,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1198",
+     "sku": "AF-HDY-10-SAN-L",
+     "price": "52.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1199",
+     "stock": {
+      "main_warehouse": 4,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1200",
+     "sku": "AF-HDY-10-SAN-XL",
+     "price": "52.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1201",
+     "stock": {
+      "main_warehouse": 19,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1202",
+     "sku": "AF-HDY-10-RUS-S",
+     "price": "52.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1203",
+     "stock": {
+      "main_warehouse": 21,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1204",
+     "sku": "AF-HDY-10-RUS-M",
+     "price": "52.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1205",
+     "stock": {
+      "main_warehouse": 53,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1206",
+     "sku": "AF-HDY-10-RUS-L",
+     "price": "52.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1207",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1208",
+     "sku": "AF-HDY-10-RUS-XL",
+     "price": "52.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1209",
+     "stock": {
+      "main_warehouse": 53,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1210",
+     "sku": "AF-HDY-10-FOR-S",
+     "price": "52.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1211",
+     "stock": {
+      "main_warehouse": 16,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1212",
+     "sku": "AF-HDY-10-FOR-M",
+     "price": "52.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1213",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1214",
+     "sku": "AF-HDY-10-FOR-L",
+     "price": "52.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1215",
+     "stock": {
+      "main_warehouse": 30,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1216",
+     "sku": "AF-HDY-10-FOR-XL",
+     "price": "52.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1217",
+     "stock": {
+      "main_warehouse": 54,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-pullover-hoodie-forest.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1218",
+   "handle": "linden-denim-jeans",
+   "title": "Linden Denim Jeans",
+   "vendor": "Alder & Finch",
+   "productType": "Jeans",
+   "tags": [
+    "jeans",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Linden Denim Jeans from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1219",
+     "sku": "AF-JNS-11-BLA-S",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1220",
+     "stock": {
+      "main_warehouse": 44,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1221",
+     "sku": "AF-JNS-11-BLA-M",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1222",
+     "stock": {
+      "main_warehouse": 40,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1223",
+     "sku": "AF-JNS-11-BLA-L",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1224",
+     "stock": {
+      "main_warehouse": 40,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1225",
+     "sku": "AF-JNS-11-BLA-XL",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1226",
+     "stock": {
+      "main_warehouse": 10,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1227",
+     "sku": "AF-JNS-11-NAV-S",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1228",
+     "stock": {
+      "main_warehouse": 21,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-denim-jeans-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1229",
+     "sku": "AF-JNS-11-NAV-M",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1230",
+     "stock": {
+      "main_warehouse": 25,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-denim-jeans-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1231",
+     "sku": "AF-JNS-11-NAV-L",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1232",
+     "stock": {
+      "main_warehouse": 20,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-denim-jeans-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1233",
+     "sku": "AF-JNS-11-NAV-XL",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1234",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-denim-jeans-navy.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1235",
+   "handle": "marlow-field-jacket",
+   "title": "Marlow Field Jacket",
+   "vendor": "Alder & Finch",
+   "productType": "Jacket",
+   "tags": [
+    "jacket",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Marlow Field Jacket from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1236",
+     "sku": "AF-JKT-12-NAV-XS",
+     "price": "84.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1237",
+     "stock": {
+      "main_warehouse": 27,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1238",
+     "sku": "AF-JKT-12-NAV-S",
+     "price": "84.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1239",
+     "stock": {
+      "main_warehouse": 49,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1240",
+     "sku": "AF-JKT-12-NAV-M",
+     "price": "84.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1241",
+     "stock": {
+      "main_warehouse": 7,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1242",
+     "sku": "AF-JKT-12-NAV-L",
+     "price": "84.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1243",
+     "stock": {
+      "main_warehouse": 43,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1244",
+     "sku": "AF-JKT-12-NAV-XL",
+     "price": "84.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1245",
+     "stock": {
+      "main_warehouse": 47,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1246",
+     "sku": "AF-JKT-12-SLA-XS",
+     "price": "84.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1247",
+     "stock": {
+      "main_warehouse": 14,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1248",
+     "sku": "AF-JKT-12-SLA-S",
+     "price": "84.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1249",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1250",
+     "sku": "AF-JKT-12-SLA-M",
+     "price": "84.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1251",
+     "stock": {
+      "main_warehouse": 13,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1252",
+     "sku": "AF-JKT-12-SLA-L",
+     "price": "84.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1253",
+     "stock": {
+      "main_warehouse": 9,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1254",
+     "sku": "AF-JKT-12-SLA-XL",
+     "price": "84.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1255",
+     "stock": {
+      "main_warehouse": 16,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1256",
+     "sku": "AF-JKT-12-FOR-XS",
+     "price": "84.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1257",
+     "stock": {
+      "main_warehouse": 54,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1258",
+     "sku": "AF-JKT-12-FOR-S",
+     "price": "84.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1259",
+     "stock": {
+      "main_warehouse": 42,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1260",
+     "sku": "AF-JKT-12-FOR-M",
+     "price": "84.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1261",
+     "stock": {
+      "main_warehouse": 17,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1262",
+     "sku": "AF-JKT-12-FOR-L",
+     "price": "84.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1263",
+     "stock": {
+      "main_warehouse": 13,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1264",
+     "sku": "AF-JKT-12-FOR-XL",
+     "price": "84.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1265",
+     "stock": {
+      "main_warehouse": 1,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-field-jacket-forest.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1266",
+   "handle": "juniper-summer-dress",
+   "title": "Juniper Summer Dress",
+   "vendor": "Alder & Finch",
+   "productType": "Dress",
+   "tags": [
+    "dress",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Juniper Summer Dress from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1267",
+     "sku": "AF-DRS-13-FOR-S",
+     "price": "60.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1268",
+     "stock": {
+      "main_warehouse": 31,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1269",
+     "sku": "AF-DRS-13-FOR-M",
+     "price": "60.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1270",
+     "stock": {
+      "main_warehouse": 45,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1271",
+     "sku": "AF-DRS-13-FOR-L",
+     "price": "60.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1272",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1273",
+     "sku": "AF-DRS-13-SLA-S",
+     "price": "60.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1274",
+     "stock": {
+      "main_warehouse": 31,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1275",
+     "sku": "AF-DRS-13-SLA-M",
+     "price": "60.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1276",
+     "stock": {
+      "main_warehouse": 43,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1277",
+     "sku": "AF-DRS-13-SLA-L",
+     "price": "60.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1278",
+     "stock": {
+      "main_warehouse": 16,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1279",
+     "sku": "AF-DRS-13-RUS-S",
+     "price": "60.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1280",
+     "stock": {
+      "main_warehouse": 26,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1281",
+     "sku": "AF-DRS-13-RUS-M",
+     "price": "60.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1282",
+     "stock": {
+      "main_warehouse": 55,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1283",
+     "sku": "AF-DRS-13-RUS-L",
+     "price": "60.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1284",
+     "stock": {
+      "main_warehouse": 46,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-summer-dress-rust.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1285",
+   "handle": "classic-chino-shorts",
+   "title": "Classic Chino Shorts",
+   "vendor": "Alder & Finch",
+   "productType": "Shorts",
+   "tags": [
+    "shorts",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Classic Chino Shorts from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1286",
+     "sku": "AF-SHT-14-BLA-S",
+     "price": "31.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1287",
+     "stock": {
+      "main_warehouse": 12,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1288",
+     "sku": "AF-SHT-14-BLA-M",
+     "price": "31.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1289",
+     "stock": {
+      "main_warehouse": 10,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1290",
+     "sku": "AF-SHT-14-BLA-L",
+     "price": "31.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1291",
+     "stock": {
+      "main_warehouse": 53,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1292",
+     "sku": "AF-SHT-14-BLA-XL",
+     "price": "31.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1293",
+     "stock": {
+      "main_warehouse": 38,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1294",
+     "sku": "AF-SHT-14-FOR-S",
+     "price": "31.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1295",
+     "stock": {
+      "main_warehouse": 17,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1296",
+     "sku": "AF-SHT-14-FOR-M",
+     "price": "31.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1297",
+     "stock": {
+      "main_warehouse": 59,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1298",
+     "sku": "AF-SHT-14-FOR-L",
+     "price": "31.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1299",
+     "stock": {
+      "main_warehouse": 6,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1300",
+     "sku": "AF-SHT-14-FOR-XL",
+     "price": "31.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1301",
+     "stock": {
+      "main_warehouse": 48,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1302",
+     "sku": "AF-SHT-14-OLI-S",
+     "price": "31.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1303",
+     "stock": {
+      "main_warehouse": 57,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1304",
+     "sku": "AF-SHT-14-OLI-M",
+     "price": "31.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1305",
+     "stock": {
+      "main_warehouse": 43,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1306",
+     "sku": "AF-SHT-14-OLI-L",
+     "price": "31.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1307",
+     "stock": {
+      "main_warehouse": 33,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1308",
+     "sku": "AF-SHT-14-OLI-XL",
+     "price": "31.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1309",
+     "stock": {
+      "main_warehouse": 53,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-chino-shorts-olive.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1310",
+   "handle": "willow-twill-cap",
+   "title": "Willow Twill Cap",
+   "vendor": "Alder & Finch",
+   "productType": "Cap",
+   "tags": [
+    "cap",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Willow Twill Cap from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1311",
+     "sku": "AF-CAP-15-NAV-ONESIZE",
+     "price": "19.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "One Size"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1312",
+     "stock": {
+      "main_warehouse": 5,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/willow-twill-cap-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1313",
+     "sku": "AF-CAP-15-FOR-ONESIZE",
+     "price": "19.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "One Size"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1314",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/willow-twill-cap-forest.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1315",
+   "handle": "birch-merino-knit",
+   "title": "Birch Merino - Knit",
+   "vendor": "Alder & Finch",
+   "productType": "Knit",
+   "tags": [
+    "apparel"
+   ],
+   "descriptionHtml": "<p>Birch Merino Knit from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1316",
+     "sku": "AF-KNT-16-FOR-S",
+     "price": "77.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1317",
+     "stock": {
+      "main_warehouse": 57,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1318",
+     "sku": "AF-KNT-16-FOR-M",
+     "price": "77.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1319",
+     "stock": {
+      "main_warehouse": 48,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1320",
+     "sku": "AF-KNT-16-FOR-L",
+     "price": "77.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1321",
+     "stock": {
+      "main_warehouse": 40,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1322",
+     "sku": "AF-KNT-16-OLI-S",
+     "price": "77.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1323",
+     "stock": {
+      "main_warehouse": 53,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1324",
+     "sku": "AF-KNT-16-OLI-M",
+     "price": "77.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1325",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1326",
+     "sku": "AF-KNT-16-OLI-L",
+     "price": "77.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1327",
+     "stock": {
+      "main_warehouse": 52,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1328",
+     "sku": "AF-KNT-16-SLA-S",
+     "price": "77.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1329",
+     "stock": {
+      "main_warehouse": 2,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1330",
+     "sku": "AF-KNT-16-SLA-M",
+     "price": "77.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1331",
+     "stock": {
+      "main_warehouse": 39,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1332",
+     "sku": "AF-KNT-16-SLA-L",
+     "price": "77.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1333",
+     "stock": {
+      "main_warehouse": 38,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-merino-knit-slate.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1334",
+   "handle": "harbor-crew-t-shirt",
+   "title": "Harbor Crew T-Shirt",
+   "vendor": "Alder & Finch",
+   "productType": "T-Shirt",
+   "tags": [
+    "t-shirt",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Harbor Crew T-Shirt from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1335",
+     "sku": "AF-TEE-17-OLI-S",
+     "price": "24.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1336",
+     "stock": {
+      "main_warehouse": 46,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-crew-t-shirt-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1337",
+     "sku": "AF-TEE-17-OLI-M",
+     "price": "24.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1338",
+     "stock": {
+      "main_warehouse": 18,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-crew-t-shirt-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1339",
+     "sku": "AF-TEE-17-OLI-L",
+     "price": "24.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1340",
+     "stock": {
+      "main_warehouse": 19,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-crew-t-shirt-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1341",
+     "sku": "AF-TEE-17-SLA-S",
+     "price": "24.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1342",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1343",
+     "sku": "AF-TEE-17-SLA-M",
+     "price": "24.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1344",
+     "stock": {
+      "main_warehouse": 12,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1345",
+     "sku": "AF-TEE-17-SLA-L",
+     "price": "24.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1346",
+     "stock": {
+      "main_warehouse": 32,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-crew-t-shirt-slate.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1347",
+   "handle": "marlow-pullover-hoodie",
+   "title": "Marlow Pullover Hoodie",
+   "vendor": "Alder & Finch",
+   "productType": "Hoodie",
+   "tags": [
+    "hoodie",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Marlow Pullover Hoodie from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1348",
+     "sku": "AF-HDY-18-WHI-XS",
+     "price": "79.99",
+     "options": {
+      "Color": "White",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1349",
+     "stock": {
+      "main_warehouse": 65,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1350",
+     "sku": "AF-HDY-18-WHI-S",
+     "price": "79.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1351",
+     "stock": {
+      "main_warehouse": 44,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1352",
+     "sku": "AF-HDY-18-WHI-M",
+     "price": "79.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1353",
+     "stock": {
+      "main_warehouse": 63,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1354",
+     "sku": "AF-HDY-18-WHI-L",
+     "price": "79.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1355",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1356",
+     "sku": "AF-HDY-18-WHI-XL",
+     "price": "79.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1357",
+     "stock": {
+      "main_warehouse": 37,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1358",
+     "sku": "AF-HDY-18-FOR-XS",
+     "price": "79.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1359",
+     "stock": {
+      "main_warehouse": 28,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1360",
+     "sku": "AF-HDY-18-FOR-S",
+     "price": "79.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1361",
+     "stock": {
+      "main_warehouse": 38,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1362",
+     "sku": "AF-HDY-18-FOR-M",
+     "price": "79.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1363",
+     "stock": {
+      "main_warehouse": 44,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1364",
+     "sku": "AF-HDY-18-FOR-L",
+     "price": "79.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1365",
+     "stock": {
+      "main_warehouse": 33,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1366",
+     "sku": "AF-HDY-18-FOR-XL",
+     "price": "79.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1367",
+     "stock": {
+      "main_warehouse": 44,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-pullover-hoodie-forest.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1368",
+   "handle": "elm-field-jacket",
+   "title": "Elm Field Jacket",
+   "vendor": "Alder & Finch",
+   "productType": "Jacket",
+   "tags": [
+    "jacket",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Elm Field Jacket from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1369",
+     "sku": "AF-JKT-19-WHI-S",
+     "price": "110.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1370",
+     "stock": {
+      "main_warehouse": 59,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-field-jacket-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1371",
+     "sku": "AF-JKT-19-WHI-M",
+     "price": "110.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1372",
+     "stock": {
+      "main_warehouse": 26,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-field-jacket-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1373",
+     "sku": "AF-JKT-19-WHI-L",
+     "price": "110.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1374",
+     "stock": {
+      "main_warehouse": 56,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-field-jacket-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1375",
+     "sku": "AF-JKT-19-WHI-XL",
+     "price": "110.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1376",
+     "stock": {
+      "main_warehouse": 22,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-field-jacket-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1377",
+     "sku": "AF-JKT-19-BLA-S",
+     "price": "110.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1378",
+     "stock": {
+      "main_warehouse": 31,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-field-jacket-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1379",
+     "sku": "AF-JKT-19-BLA-M",
+     "price": "110.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1380",
+     "stock": {
+      "main_warehouse": 47,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-field-jacket-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1381",
+     "sku": "AF-JKT-19-BLA-L",
+     "price": "110.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1382",
+     "stock": {
+      "main_warehouse": 18,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-field-jacket-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1383",
+     "sku": "AF-JKT-19-BLA-XL",
+     "price": "110.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1384",
+     "stock": {
+      "main_warehouse": 44,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-field-jacket-black.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1385",
+   "handle": "classic-summer-dress",
+   "title": "Classic Summer Dress",
+   "vendor": "Alder & Finch",
+   "productType": "Dress",
+   "tags": [
+    "dress",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Classic Summer Dress from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1386",
+     "sku": "AF-DRS-20-OLI-XS",
+     "price": "69.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1387",
+     "stock": {
+      "main_warehouse": 31,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1388",
+     "sku": "AF-DRS-20-OLI-S",
+     "price": "69.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1389",
+     "stock": {
+      "main_warehouse": 9,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1390",
+     "sku": "AF-DRS-20-OLI-M",
+     "price": "69.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1391",
+     "stock": {
+      "main_warehouse": 43,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1392",
+     "sku": "AF-DRS-20-OLI-L",
+     "price": "69.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1393",
+     "stock": {
+      "main_warehouse": 54,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1394",
+     "sku": "AF-DRS-20-OLI-XL",
+     "price": "69.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1395",
+     "stock": {
+      "main_warehouse": 48,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1396",
+     "sku": "AF-DRS-20-RUS-XS",
+     "price": "69.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1397",
+     "stock": {
+      "main_warehouse": 17,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1398",
+     "sku": "AF-DRS-20-RUS-S",
+     "price": "69.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1399",
+     "stock": {
+      "main_warehouse": 10,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1400",
+     "sku": "AF-DRS-20-RUS-M",
+     "price": "69.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1401",
+     "stock": {
+      "main_warehouse": 55,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1402",
+     "sku": "AF-DRS-20-RUS-L",
+     "price": "69.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1403",
+     "stock": {
+      "main_warehouse": 30,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1404",
+     "sku": "AF-DRS-20-RUS-XL",
+     "price": "69.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1405",
+     "stock": {
+      "main_warehouse": 16,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1406",
+     "sku": "AF-DRS-20-SLA-XS",
+     "price": "69.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1407",
+     "stock": {
+      "main_warehouse": 15,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1408",
+     "sku": "AF-DRS-20-SLA-S",
+     "price": "69.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1409",
+     "stock": {
+      "main_warehouse": 9,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1410",
+     "sku": "AF-DRS-20-SLA-M",
+     "price": "69.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1411",
+     "stock": {
+      "main_warehouse": 54,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1412",
+     "sku": "AF-DRS-20-SLA-L",
+     "price": "69.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1413",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-summer-dress-slate.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1414",
+   "handle": "linden-chino-shorts",
+   "title": "Linden Chino Shorts",
+   "vendor": "Alder & Finch",
+   "productType": "Shorts",
+   "tags": [
+    "shorts",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Linden Chino Shorts from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1415",
+     "sku": "AF-SHT-21-BLA-S",
+     "price": "36.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1416",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1417",
+     "sku": "AF-SHT-21-BLA-M",
+     "price": "36.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1418",
+     "stock": {
+      "main_warehouse": 44,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1419",
+     "sku": "AF-SHT-21-BLA-L",
+     "price": "36.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1420",
+     "stock": {
+      "main_warehouse": 52,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1421",
+     "sku": "AF-SHT-21-BLA-XL",
+     "price": "36.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1422",
+     "stock": {
+      "main_warehouse": 14,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1423",
+     "sku": "AF-SHT-21-WHI-S",
+     "price": "36.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1424",
+     "stock": {
+      "main_warehouse": 43,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-chino-shorts-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1425",
+     "sku": "AF-SHT-21-WHI-M",
+     "price": "36.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1426",
+     "stock": {
+      "main_warehouse": 48,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-chino-shorts-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1427",
+     "sku": "AF-SHT-21-WHI-L",
+     "price": "36.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1428",
+     "stock": {
+      "main_warehouse": 8,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-chino-shorts-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1429",
+     "sku": "AF-SHT-21-WHI-XL",
+     "price": "36.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1430",
+     "stock": {
+      "main_warehouse": 39,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/linden-chino-shorts-white.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1431",
+   "handle": "classic-twill-cap",
+   "title": "Classic Twill Cap",
+   "vendor": "Alder & Finch",
+   "productType": "Cap",
+   "tags": [
+    "cap",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Classic Twill Cap from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1432",
+     "sku": "AF-CAP-22-BLA-ONESIZE",
+     "price": "14.99",
+     "options": {
+      "Color": "Black",
+      "Size": "One Size"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1433",
+     "stock": {
+      "main_warehouse": 55,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-twill-cap-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1434",
+     "sku": "AF-CAP-22-WHI-ONESIZE",
+     "price": "14.99",
+     "options": {
+      "Color": "White",
+      "Size": "One Size"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1435",
+     "stock": {
+      "main_warehouse": 30,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/classic-twill-cap-white.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1436",
+   "handle": "juniper-merino-knit",
+   "title": "Juniper Merino Knit",
+   "vendor": "Alder & Finch",
+   "productType": "Knit",
+   "tags": [
+    "knit",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Juniper Merino Knit from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1437",
+     "sku": "AF-KNT-23-BLA-XS",
+     "price": "68.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1438",
+     "stock": {
+      "main_warehouse": 6,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1439",
+     "sku": "AF-KNT-23-BLA-S",
+     "price": "68.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1440",
+     "stock": {
+      "main_warehouse": 24,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1441",
+     "sku": "AF-KNT-23-BLA-M",
+     "price": "68.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1442",
+     "stock": {
+      "main_warehouse": 27,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1443",
+     "sku": "AF-KNT-23-BLA-L",
+     "price": "68.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1444",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1445",
+     "sku": "AF-KNT-23-BLA-XL",
+     "price": "68.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1446",
+     "stock": {
+      "main_warehouse": 15,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1447",
+     "sku": "AF-KNT-23-SLA-XS",
+     "price": "68.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1448",
+     "stock": {
+      "main_warehouse": 28,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1449",
+     "sku": "AF-KNT-23-SLA-S",
+     "price": "68.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1450",
+     "stock": {
+      "main_warehouse": 40,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1451",
+     "sku": "AF-KNT-23-SLA-M",
+     "price": "68.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1452",
+     "stock": {
+      "main_warehouse": 49,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1453",
+     "sku": "AF-KNT-23-SLA-L",
+     "price": "68.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1454",
+     "stock": {
+      "main_warehouse": 10,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1455",
+     "sku": "AF-KNT-23-SLA-XL",
+     "price": "68.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1456",
+     "stock": {
+      "main_warehouse": 21,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1457",
+     "sku": "AF-KNT-23-NAV-XS",
+     "price": "68.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1458",
+     "stock": {
+      "main_warehouse": 8,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1459",
+     "sku": "AF-KNT-23-NAV-S",
+     "price": "68.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1460",
+     "stock": {
+      "main_warehouse": 53,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1461",
+     "sku": "AF-KNT-23-NAV-M",
+     "price": "68.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1462",
+     "stock": {
+      "main_warehouse": 59,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1463",
+     "sku": "AF-KNT-23-NAV-L",
+     "price": "68.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1464",
+     "stock": {
+      "main_warehouse": 5,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1465",
+     "sku": "AF-KNT-23-NAV-XL",
+     "price": "68.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1466",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/juniper-merino-knit-navy.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1467",
+   "handle": "elm-pullover-hoodie",
+   "title": "Elm Pullover Hoodie",
+   "vendor": "Alder & Finch",
+   "productType": "Hoodie",
+   "tags": [
+    "hoodie",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Elm Pullover Hoodie from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1468",
+     "sku": "AF-HDY-24-BLA-S",
+     "price": "70.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1469",
+     "stock": {
+      "main_warehouse": 63,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-pullover-hoodie-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1470",
+     "sku": "AF-HDY-24-BLA-M",
+     "price": "70.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1471",
+     "stock": {
+      "main_warehouse": 29,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-pullover-hoodie-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1472",
+     "sku": "AF-HDY-24-BLA-L",
+     "price": "70.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1473",
+     "stock": {
+      "main_warehouse": 34,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-pullover-hoodie-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1474",
+     "sku": "AF-HDY-24-BLA-XL",
+     "price": "70.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1475",
+     "stock": {
+      "main_warehouse": 34,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-pullover-hoodie-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1476",
+     "sku": "AF-HDY-24-SAN-S",
+     "price": "70.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1477",
+     "stock": {
+      "main_warehouse": 39,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-pullover-hoodie-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1478",
+     "sku": "AF-HDY-24-SAN-M",
+     "price": "70.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1479",
+     "stock": {
+      "main_warehouse": 24,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-pullover-hoodie-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1480",
+     "sku": "AF-HDY-24-SAN-L",
+     "price": "70.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1481",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-pullover-hoodie-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1482",
+     "sku": "AF-HDY-24-SAN-XL",
+     "price": "70.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1483",
+     "stock": {
+      "main_warehouse": 26,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-pullover-hoodie-sand.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1484",
+   "handle": "marlow-denim-jeans",
+   "title": "Marlow Denim Jeans",
+   "vendor": "Alder & Finch",
+   "productType": "Jeans",
+   "tags": [
+    "jeans",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Marlow Denim Jeans from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1485",
+     "sku": "AF-JNS-25-BLA-S",
+     "price": "61.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1486",
+     "stock": {
+      "main_warehouse": 51,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1487",
+     "sku": "AF-JNS-25-BLA-M",
+     "price": "61.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1488",
+     "stock": {
+      "main_warehouse": 11,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1489",
+     "sku": "AF-JNS-25-BLA-L",
+     "price": "61.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1490",
+     "stock": {
+      "main_warehouse": 16,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1491",
+     "sku": "AF-JNS-25-BLA-XL",
+     "price": "61.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1492",
+     "stock": {
+      "main_warehouse": 48,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1493",
+     "sku": "AF-JNS-25-WHI-S",
+     "price": "61.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1494",
+     "stock": {
+      "main_warehouse": 20,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1495",
+     "sku": "AF-JNS-25-WHI-M",
+     "price": "61.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1496",
+     "stock": {
+      "main_warehouse": 43,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1497",
+     "sku": "AF-JNS-25-WHI-L",
+     "price": "61.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1498",
+     "stock": {
+      "main_warehouse": 45,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1499",
+     "sku": "AF-JNS-25-WHI-XL",
+     "price": "61.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1500",
+     "stock": {
+      "main_warehouse": 28,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1501",
+     "sku": "AF-JNS-25-FOR-S",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1502",
+     "stock": {
+      "main_warehouse": 0,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1503",
+     "sku": "AF-JNS-25-FOR-M",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1504",
+     "stock": {
+      "main_warehouse": 24,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1505",
+     "sku": "AF-JNS-25-FOR-L",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1506",
+     "stock": {
+      "main_warehouse": 0,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1507",
+     "sku": "AF-JNS-25-FOR-XL",
+     "price": "61.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1508",
+     "stock": {
+      "main_warehouse": 10,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-denim-jeans-forest.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1509",
+   "handle": "aspen-summer-dress",
+   "title": "Aspen Summer Dress",
+   "vendor": "Alder & Finch",
+   "productType": "Dress",
+   "tags": [
+    "dress",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Aspen Summer Dress from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1510",
+     "sku": "AF-DRS-26-BLA-XS",
+     "price": "45.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1511",
+     "stock": {
+      "main_warehouse": 1,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1512",
+     "sku": "AF-DRS-26-BLA-S",
+     "price": "45.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1513",
+     "stock": {
+      "main_warehouse": 7,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1514",
+     "sku": "AF-DRS-26-BLA-M",
+     "price": "45.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1515",
+     "stock": {
+      "main_warehouse": 38,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1516",
+     "sku": "AF-DRS-26-BLA-L",
+     "price": "45.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1517",
+     "stock": {
+      "main_warehouse": 16,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1518",
+     "sku": "AF-DRS-26-BLA-XL",
+     "price": "45.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1519",
+     "stock": {
+      "main_warehouse": 20,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1520",
+     "sku": "AF-DRS-26-SAN-XS",
+     "price": "45.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1521",
+     "stock": {
+      "main_warehouse": 27,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1522",
+     "sku": "AF-DRS-26-SAN-S",
+     "price": "45.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1523",
+     "stock": {
+      "main_warehouse": 57,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1524",
+     "sku": "AF-DRS-26-SAN-M",
+     "price": "45.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1525",
+     "stock": {
+      "main_warehouse": 26,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1526",
+     "sku": "AF-DRS-26-SAN-L",
+     "price": "45.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1527",
+     "stock": {
+      "main_warehouse": 34,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1528",
+     "sku": "AF-DRS-26-SAN-XL",
+     "price": "45.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1529",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1530",
+     "sku": "AF-DRS-26-WHI-XS",
+     "price": "45.99",
+     "options": {
+      "Color": "White",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1531",
+     "stock": {
+      "main_warehouse": 52,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1532",
+     "sku": "AF-DRS-26-WHI-S",
+     "price": "45.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1533",
+     "stock": {
+      "main_warehouse": 10,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1534",
+     "sku": "AF-DRS-26-WHI-M",
+     "price": "45.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1535",
+     "stock": {
+      "main_warehouse": 49,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1536",
+     "sku": "AF-DRS-26-WHI-L",
+     "price": "45.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1537",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1538",
+     "sku": "AF-DRS-26-WHI-XL",
+     "price": "45.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1539",
+     "stock": {
+      "main_warehouse": 11,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-summer-dress-white.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1540",
+   "handle": "elm-chino-shorts",
+   "title": "Elm Chino Shorts",
+   "vendor": "Alder & Finch",
+   "productType": "Shorts",
+   "tags": [
+    "shorts",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Elm Chino Shorts from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1541",
+     "sku": "AF-SHT-27-BLA-S",
+     "price": "35.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1542",
+     "stock": {
+      "main_warehouse": 0,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1543",
+     "sku": "AF-SHT-27-BLA-M",
+     "price": "35.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1544",
+     "stock": {
+      "main_warehouse": 1,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1545",
+     "sku": "AF-SHT-27-BLA-L",
+     "price": "35.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1546",
+     "stock": {
+      "main_warehouse": 7,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1547",
+     "sku": "AF-SHT-27-SLA-S",
+     "price": "35.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1548",
+     "stock": {
+      "main_warehouse": 46,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1549",
+     "sku": "AF-SHT-27-SLA-M",
+     "price": "35.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1550",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1551",
+     "sku": "AF-SHT-27-SLA-L",
+     "price": "35.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1552",
+     "stock": {
+      "main_warehouse": 25,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1553",
+     "sku": "AF-SHT-27-FOR-S",
+     "price": "35.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1554",
+     "stock": {
+      "main_warehouse": 19,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1555",
+     "sku": "AF-SHT-27-FOR-M",
+     "price": "35.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1556",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-forest.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1557",
+     "sku": "AF-SHT-27-FOR-L",
+     "price": "35.99",
+     "options": {
+      "Color": "Forest",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1558",
+     "stock": {
+      "main_warehouse": 4,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/elm-chino-shorts-forest.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1559",
+   "handle": "harbor-twill-cap",
+   "title": "Harbor Twill Cap",
+   "vendor": "Alder & Finch",
+   "productType": "Cap",
+   "tags": [
+    "cap",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Harbor Twill Cap from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1560",
+     "sku": "AF-CAP-28-RUS-ONESIZE",
+     "price": "21.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "One Size"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1561",
+     "stock": {
+      "main_warehouse": 45,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-twill-cap-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1562",
+     "sku": "AF-CAP-28-SAN-ONESIZE",
+     "price": "21.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "One Size"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1563",
+     "stock": {
+      "main_warehouse": 13,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-twill-cap-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1564",
+     "sku": "AF-CAP-28-OLI-ONESIZE",
+     "price": "21.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "One Size"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1565",
+     "stock": {
+      "main_warehouse": 51,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-twill-cap-olive.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1566",
+   "handle": "cedar-crew-t-shirt",
+   "title": "Cedar Crew T-Shirt",
+   "vendor": "Alder & Finch",
+   "productType": "T-Shirt",
+   "tags": [
+    "t-shirt",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Cedar Crew T-Shirt from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1567",
+     "sku": "AF-TEE-29-SAN-XS",
+     "price": "27.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1568",
+     "stock": {
+      "main_warehouse": 11,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1569",
+     "sku": "AF-TEE-29-SAN-S",
+     "price": "27.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1570",
+     "stock": {
+      "main_warehouse": 39,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1571",
+     "sku": "AF-TEE-29-SAN-M",
+     "price": "27.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1572",
+     "stock": {
+      "main_warehouse": 59,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1573",
+     "sku": "AF-TEE-29-SAN-L",
+     "price": "27.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1574",
+     "stock": {
+      "main_warehouse": 28,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1575",
+     "sku": "AF-TEE-29-SAN-XL",
+     "price": "27.99",
+     "options": {
+      "Color": "Sand",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1576",
+     "stock": {
+      "main_warehouse": 9,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-sand.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1577",
+     "sku": "AF-TEE-29-OLI-XS",
+     "price": "27.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1578",
+     "stock": {
+      "main_warehouse": 29,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1579",
+     "sku": "AF-TEE-29-OLI-S",
+     "price": "27.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1580",
+     "stock": {
+      "main_warehouse": 38,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1581",
+     "sku": "AF-TEE-29-OLI-M",
+     "price": "27.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1582",
+     "stock": {
+      "main_warehouse": 53,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1583",
+     "sku": "AF-TEE-29-OLI-L",
+     "price": "27.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1584",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1585",
+     "sku": "AF-TEE-29-OLI-XL",
+     "price": "27.99",
+     "options": {
+      "Color": "Olive",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1586",
+     "stock": {
+      "main_warehouse": 9,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-olive.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1587",
+     "sku": "AF-TEE-29-SLA-XS",
+     "price": "27.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1588",
+     "stock": {
+      "main_warehouse": 30,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1589",
+     "sku": "AF-TEE-29-SLA-S",
+     "price": "27.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1590",
+     "stock": {
+      "main_warehouse": 29,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1591",
+     "sku": "AF-TEE-29-SLA-M",
+     "price": "27.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1592",
+     "stock": {
+      "main_warehouse": 58,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1593",
+     "sku": "AF-TEE-29-SLA-L",
+     "price": "27.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1594",
+     "stock": {
+      "main_warehouse": 5,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-slate.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1595",
+     "sku": "AF-TEE-29-SLA-XL",
+     "price": "27.99",
+     "options": {
+      "Color": "Slate",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1596",
+     "stock": {
+      "main_warehouse": 0,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/cedar-crew-t-shirt-slate.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1597",
+   "handle": "harbor-pullover-hoodie",
+   "title": "Harbor Pullover Hoodie",
+   "vendor": "Alder & Finch",
+   "productType": "Hoodie",
+   "tags": [
+    "hoodie",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Harbor Pullover Hoodie from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1598",
+     "sku": "AF-HDY-30-BLA-S",
+     "price": "78.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1599",
+     "stock": {
+      "main_warehouse": 0,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1600",
+     "sku": "AF-HDY-30-BLA-M",
+     "price": "78.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1601",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1602",
+     "sku": "AF-HDY-30-BLA-L",
+     "price": "78.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1603",
+     "stock": {
+      "main_warehouse": 6,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1604",
+     "sku": "AF-HDY-30-WHI-S",
+     "price": "78.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1605",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1606",
+     "sku": "AF-HDY-30-WHI-M",
+     "price": "78.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1607",
+     "stock": {
+      "main_warehouse": 14,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1608",
+     "sku": "AF-HDY-30-WHI-L",
+     "price": "78.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1609",
+     "stock": {
+      "main_warehouse": 49,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1610",
+     "sku": "AF-HDY-30-NAV-S",
+     "price": "78.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1611",
+     "stock": {
+      "main_warehouse": 52,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1612",
+     "sku": "AF-HDY-30-NAV-M",
+     "price": "78.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1613",
+     "stock": {
+      "main_warehouse": 25,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1614",
+     "sku": "AF-HDY-30-NAV-L",
+     "price": "78.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1615",
+     "stock": {
+      "main_warehouse": 20,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/harbor-pullover-hoodie-navy.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1616",
+   "handle": "birch-denim-jeans",
+   "title": "Birch Denim Jeans",
+   "vendor": "Alder & Finch",
+   "productType": "Jeans",
+   "tags": [
+    "jeans",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Birch Denim Jeans from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1617",
+     "sku": "AF-JNS-31-WHI-XS",
+     "price": "54.99",
+     "options": {
+      "Color": "White",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1618",
+     "stock": {
+      "main_warehouse": 10,
+      "retail_store": 7
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1619",
+     "sku": "AF-JNS-31-WHI-S",
+     "price": "54.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1620",
+     "stock": {
+      "main_warehouse": 21,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1621",
+     "sku": "AF-JNS-31-WHI-M",
+     "price": "54.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1622",
+     "stock": {
+      "main_warehouse": 13,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1623",
+     "sku": "AF-JNS-31-WHI-L",
+     "price": "54.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1624",
+     "stock": {
+      "main_warehouse": 11,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1625",
+     "sku": "AF-JNS-31-WHI-XL",
+     "price": "54.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1626",
+     "stock": {
+      "main_warehouse": 45,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1627",
+     "sku": "AF-JNS-31-BLA-XS",
+     "price": "54.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1628",
+     "stock": {
+      "main_warehouse": 32,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1629",
+     "sku": "AF-JNS-31-BLA-S",
+     "price": "54.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1630",
+     "stock": {
+      "main_warehouse": 56,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1631",
+     "sku": "AF-JNS-31-BLA-M",
+     "price": "54.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1632",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1633",
+     "sku": "AF-JNS-31-BLA-L",
+     "price": "54.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1634",
+     "stock": {
+      "main_warehouse": 57,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1635",
+     "sku": "AF-JNS-31-BLA-XL",
+     "price": "54.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1636",
+     "stock": {
+      "main_warehouse": 1,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/birch-denim-jeans-black.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1637",
+   "handle": "marlow-summer-dress",
+   "title": "Marlow Summer Dress",
+   "vendor": "Alder & Finch",
+   "productType": "Dress",
+   "tags": [
+    "dress",
+    "apparel",
+    "new-season"
+   ],
+   "descriptionHtml": "<p>Marlow Summer Dress from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1638",
+     "sku": "AF-DRS-32-BLA-XS",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1639",
+     "stock": {
+      "main_warehouse": 56,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1640",
+     "sku": "AF-DRS-32-BLA-S",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1641",
+     "stock": {
+      "main_warehouse": 59,
+      "retail_store": 4
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1642",
+     "sku": "AF-DRS-32-BLA-M",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1643",
+     "stock": {
+      "main_warehouse": 32,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1644",
+     "sku": "AF-DRS-32-BLA-L",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1645",
+     "stock": {
+      "main_warehouse": 17,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1646",
+     "sku": "AF-DRS-32-BLA-XL",
+     "price": "51.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1647",
+     "stock": {
+      "main_warehouse": 26,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1648",
+     "sku": "AF-DRS-32-WHI-XS",
+     "price": "51.99",
+     "options": {
+      "Color": "White",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1649",
+     "stock": {
+      "main_warehouse": 33,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1650",
+     "sku": "AF-DRS-32-WHI-S",
+     "price": "51.99",
+     "options": {
+      "Color": "White",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1651",
+     "stock": {
+      "main_warehouse": 57,
+      "retail_store": 11
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1652",
+     "sku": "AF-DRS-32-WHI-M",
+     "price": "51.99",
+     "options": {
+      "Color": "White",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1653",
+     "stock": {
+      "main_warehouse": 7,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1654",
+     "sku": "AF-DRS-32-WHI-L",
+     "price": "51.99",
+     "options": {
+      "Color": "White",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1655",
+     "stock": {
+      "main_warehouse": 18,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1656",
+     "sku": "AF-DRS-32-WHI-XL",
+     "price": "51.99",
+     "options": {
+      "Color": "White",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1657",
+     "stock": {
+      "main_warehouse": 56,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-white.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1658",
+     "sku": "AF-DRS-32-NAV-XS",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XS"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1659",
+     "stock": {
+      "main_warehouse": 11,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1660",
+     "sku": "AF-DRS-32-NAV-S",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1661",
+     "stock": {
+      "main_warehouse": 43,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1662",
+     "sku": "AF-DRS-32-NAV-M",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1663",
+     "stock": {
+      "main_warehouse": 10,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1664",
+     "sku": "AF-DRS-32-NAV-L",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1665",
+     "stock": {
+      "main_warehouse": 56,
+      "retail_store": 9
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-navy.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1666",
+     "sku": "AF-DRS-32-NAV-XL",
+     "price": "51.99",
+     "options": {
+      "Color": "Navy",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1667",
+     "stock": {
+      "main_warehouse": 15,
+      "retail_store": 10
+     },
+     "imageUrl": "https://images.example.com/alder-finch/marlow-summer-dress-navy.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1668",
+   "handle": "aspen-chino-shorts",
+   "title": "Aspen Chino Shorts",
+   "vendor": "Alder & Finch",
+   "productType": "Shorts",
+   "tags": [
+    "shorts",
+    "apparel",
+    "core"
+   ],
+   "descriptionHtml": "<p>Aspen Chino Shorts from the Alder & Finch range. Medium weight, relaxed fit.</p>",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1669",
+     "sku": "AF-SHT-33-RUS-S",
+     "price": "34.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1670",
+     "stock": {
+      "main_warehouse": 31,
+      "retail_store": 8
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-chino-shorts-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1671",
+     "sku": "AF-SHT-33-RUS-M",
+     "price": "34.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1672",
+     "stock": {
+      "main_warehouse": 6,
+      "retail_store": 3
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-chino-shorts-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1673",
+     "sku": "AF-SHT-33-RUS-L",
+     "price": "34.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1674",
+     "stock": {
+      "main_warehouse": 1,
+      "retail_store": 6
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-chino-shorts-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1675",
+     "sku": "AF-SHT-33-RUS-XL",
+     "price": "34.99",
+     "options": {
+      "Color": "Rust",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1676",
+     "stock": {
+      "main_warehouse": 33,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-chino-shorts-rust.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1677",
+     "sku": "AF-SHT-33-BLA-S",
+     "price": "34.99",
+     "options": {
+      "Color": "Black",
+      "Size": "S"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1678",
+     "stock": {
+      "main_warehouse": 37,
+      "retail_store": 2
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1679",
+     "sku": "AF-SHT-33-BLA-M",
+     "price": "34.99",
+     "options": {
+      "Color": "Black",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1680",
+     "stock": {
+      "main_warehouse": 41,
+      "retail_store": 1
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1681",
+     "sku": "AF-SHT-33-BLA-L",
+     "price": "34.99",
+     "options": {
+      "Color": "Black",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1682",
+     "stock": {
+      "main_warehouse": 40,
+      "retail_store": 5
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-chino-shorts-black.jpg"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1683",
+     "sku": "AF-SHT-33-BLA-XL",
+     "price": "34.99",
+     "options": {
+      "Color": "Black",
+      "Size": "XL"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1684",
+     "stock": {
+      "main_warehouse": 35,
+      "retail_store": 0
+     },
+     "imageUrl": "https://images.example.com/alder-finch/aspen-chino-shorts-black.jpg"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1685",
+   "handle": "heritage-wool-scarf",
+   "title": "Heritage Wool Scarf",
+   "vendor": "Alder & Finch",
+   "productType": "Accessory",
+   "tags": [
+    "legacy"
+   ],
+   "descriptionHtml": "",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1686",
+     "sku": "AF-LEG-01-M",
+     "price": "29.99",
+     "options": {
+      "Color": "Grey",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1687",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 0
+     }
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1688",
+     "sku": "AF-LEG-01-L",
+     "price": "29.99",
+     "options": {
+      "Color": "Grey",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1689",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1690",
+   "handle": "legacy-rain-poncho",
+   "title": "Legacy Rain Poncho",
+   "vendor": "Alder & Finch",
+   "productType": "Accessory",
+   "tags": [
+    "legacy"
+   ],
+   "descriptionHtml": "",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1691",
+     "sku": "AF-LEG-02-M",
+     "price": "29.99",
+     "options": {
+      "Color": "Grey",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1692",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 0
+     }
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1693",
+     "sku": "AF-LEG-02-L",
+     "price": "29.99",
+     "options": {
+      "Color": "Grey",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1694",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/1695",
+   "handle": "old-season-fleece",
+   "title": "Old Season Fleece",
+   "vendor": "Alder & Finch",
+   "productType": "Accessory",
+   "tags": [
+    "legacy"
+   ],
+   "descriptionHtml": "",
+   "status": "ACTIVE",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/1696",
+     "sku": "AF-LEG-03-M",
+     "price": "29.99",
+     "options": {
+      "Color": "Grey",
+      "Size": "M"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1697",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 0
+     }
+    },
+    {
+     "id": "gid://shopify/ProductVariant/1698",
+     "sku": "AF-LEG-03-L",
+     "price": "29.99",
+     "options": {
+      "Color": "Grey",
+      "Size": "L"
+     },
+     "inventoryItemId": "gid://shopify/InventoryItem/1699",
+     "stock": {
+      "main_warehouse": 3,
+      "retail_store": 0
+     }
+    }
+   ]
+  }
+ ],
+ "locations": [
+  {
+   "id": "gid://shopify/Location/1",
+   "name": "Main Warehouse"
+  },
+  {
+   "id": "gid://shopify/Location/2",
+   "name": "Retail Store"
+  }
+ ],
+ "nextId": 5000,
+ "writes": 0,
+ "idempotency": {},
+ "faults": [
+  {
+   "op": "productSet",
+   "match": "sable-pullover-hoodie",
+   "message": "Image could not be downloaded: https://images.example.com/alder-finch/sable-pullover-hoodie-black.jpg returned 404",
+   "remaining": 1
+  }
+ ]
+}
